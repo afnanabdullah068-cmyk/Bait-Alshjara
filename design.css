@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+ background: linear-gradient( to right,rgb(12, 59, 14), rgb(215, 222, 219));
+ color: rgb(175, 167, 167);
+ height: 100vh;
+}
+
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  height: 650px;
+}
+
+nav{
+    background-color: rgb(6, 45, 6);
+    display: flex;
+    justify-content: space-between;
+    margin: 0 30p;
+    list-style: none;
+    font-size: 20px;
+    align-items: center;
+    padding: 10px;
+    font-weight: bold;
+}
+.logo{
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+    margin-top: 0;
+}
+.list-items{
+   display: flex;
+}
+.list-items li{
+   list-style: none;
+   display: flex;
+   justify-content: space-around;
+   padding: 0 15px;
+}
+.login{
+    padding: 10px;
+    width: 80px;
+    margin-top: 15px;
+    border: none;
+    background-color:rgb(46, 104, 81);
+    color: white;
+    border-radius: 20px;
+}
+.content{
+    height: 100vh;
+    width: 50%;
+    margin-top: 50px;
+    margin-left: 200px;
+    padding: 30px;
+    
+}
+.content h2{
+    font-size: 40px;
+    text-align: right;
+    margin-top: 0;
+    color: rgb(44, 42, 32);
+}
+.content h3{
+    font-size: 30px;
+    text-align: left;
+    padding: 50px;
+}
+.content p{
+    font-size: 20px;
+    display: flex;
+    flex-wrap: row;
+    padding: 30px;
+    font-style: italic;
+}
+
+hr{
+    width: 500px;
+    font-weight: bold;
+    color: rgb(5, 5, 33);
+    margin-left: 100px;
+    gap: 30px;
+}
+.content img{
+    margin: 30px;
+    width: 200px;
+    height: 150px;
+    margin-top: 20px;
+    gap: 50px;
+    border-radius: 25px;
+}
+.footer{
+    background-color: rgb(9, 69, 55);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+.footer p{
+   font-size: 20px;
+   color: white;
+}
+a{
+    color: rgb(207, 208, 216);
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 25px;
+}
+.about-us{
+    color: rgb(44, 42, 32);
+    width: 50%;
+    padding: 30px;
+    margin-left: 100px;
+}
+.about-us img{
+   display: block;
+   width: 40%;  
+   border-radius: 50%; 
+   margin-left:auto;
+   margin-top: auto;
+}
+.about-us h1,h2{
+   font-size: 40px;
+   font-weight: bold;
+   margin-top: 0%;
+}
+.about-us p{
+   font-size: 20px;
+   color: rgb(175, 167, 167);
+   display: flex;
+   justify-content:left;
+   align-items: left;
+   padding-left: 10px;
+}
+.contact-form h1{
+   text-align: center;
+   margin: 30px;
+   color: rgb(44, 42, 32);
+   font: size 20px; ;
+}
+.contact-form{
+   width: 300px;
+   margin: 20px;
+   margin-left: 500px;
+}
+.contact-form input{
+    padding: 10px;
+    width: 300px;
+    border-radius: 30px;
+    margin: 20px 0;
+    border: none;
+    background-color: rgb(184, 179, 152);
+}
+.contact-form button{
+    padding: 10px;
+    border: none;
+    width: 100px;
+    margin: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: rgb(104, 98, 73);
+    color: white;
+    font-size: 20px;
+}
+.library-content{
+   height: 100%;
+   margin: 0 50px;
+   margin-top: 50px;
+}  
+
+ h1{
+    font-size: 40px;
+    height: 50px;
+    color: rgb(44, 42, 32);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.library-content h2{
+     display: flex;
+    justify-content:center;
+    align-items: center;  
+    height: 50px; 
+}
+.library-content p{
+    font-size: 20px;
+    color: rgb(17, 14, 1); 
+    width: 80%;
+    padding-right: 30px;
+    margin-left: 200px;
+}
+.library-content img{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: 300px;  
+    height:300px;
+    border-radius: 20%;
+    margin-left: 700px;
+}
+.login-form{
+    margin-top: 40px;
+    background-color: rgba(255, 255, 255, 0.207);
+    width: 500px;
+    margin-left: 500px;
+    border-radius: 20px;
+    padding: 30px;
+    color: black;
+}
+.login-form h1{
+   text-align: center;
+   margin: 30px;
+   color: rgb(44, 42, 32);
+   font: size 20px; ;
+}
+.login-form input{
+    padding: 10px;
+    width: 400px;
+    border-radius: 30px;
+    margin: 10px 0;
+    margin-left: 30px;
+    border: none;
+    color: black;
+}
+.login-form button{
+    padding: 10px;
+    border: none;
+    width: 100px;
+    margin: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: rgb(59, 90, 59);
+    color: rgb(21, 17, 17);
+}
+.signup-para {
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 10px;
+    color: black;
+    height: 30px;
+    margin-left: 50px;
+}
+.container{
+   background-color: rgba(255, 255, 255, 0.255);
+    font-size: 20px;
+    width: 50%;
+    padding: 50px;
+    margin-left: 100px;
+    border-radius: 25%;
+    margin-top: 50px;
+}
+.container h1{
+font-size: 50px;
+}
+.container p{
+    font-size: 20px;
+    font-weight: 20px;
+    color: rgb(35, 28, 28);
+    letter-spacing: 2px;
+    width: 500px;
+    padding: 10px;
+}
